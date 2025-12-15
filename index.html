@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Guide Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        /* FIXED LOGO */
+        .logo {
+            position: fixed;
+            top: 15px;
+            left: 20px;
+            z-index: 9999;
+        }
+        .logo img {
+            height: 60px;
+            width: auto;
+        }
+
+        /* NAVIGATION BAR */
+        nav {
+            width: 100%;
+            background: #333;
+            padding: 15px 0;
+            margin-top: 90px; /* space for logo */
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 20px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+        }
+        nav ul li a:hover {
+            color: #ffeb3b;
+        }
+
+        /* BANNER */
+        .banner {
+            background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+            height: 450px;
+            background-size: cover;
+            background-position: center;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .banner h1 {
+            font-size: 50px;
+            text-shadow: 0 0 10px black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- FIXED LOGO -->
+    <div class="logo">
+        <img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8dHJhdmVsfGVufDB8fDB8fHww" alt="Website Logo">
+    </div>
+
+    <!-- NAVIGATION MENU -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destination.html">Destinations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- BANNER SECTION -->
+    <div class="banner">
+        <h1>Explore The World With Us</h1>
+    </div>
+
+</body>
+</html>
